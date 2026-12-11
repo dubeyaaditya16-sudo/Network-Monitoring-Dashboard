@@ -1,109 +1,207 @@
-# Network Monitoring & Security Dashboard (NetWatch)
 
-NetWatch is a Python-based network monitoring and security dashboard designed to visualize network activity, analyze connections, identify suspicious behavior, and provide security reports.
+# 🌐 NetWatch – Network Monitoring Dashboard
 
-## Features
+**A Python-Based Network Monitoring and Security Analysis Project**
 
-- **Network Traffic Monitoring:** Monitor network traffic statistics.
-- **Traffic Visualization:** Display network activity through interactive dashboard graphs.
-- **Protocol Detection:** Analyze TCP and UDP connections.
-- **Process Monitoring:** View process-level network activity.
-- **Connection Risk Scoring:** Assign risk scores and classifications to network connections.
-- **Suspicious Activity Detection:** Identify potentially suspicious network behavior.
-- **New Connection Alerts:** Track newly detected network endpoints.
-- **Security Event History:** Maintain a record of security events.
-- **Security Reports:** Generate downloadable security reports.
-- **CSV Export:** Export monitoring data for further analysis.
+NetWatch is a Python-powered network monitoring dashboard designed to observe network activity, analyze connections, monitor running processes, and visualize network statistics through an interactive web interface.
 
-## Technology Stack
+---
 
-- Python
-- Streamlit
-- Pandas
-- Network monitoring libraries
-- Data visualization libraries
+## 📌 Project Overview
 
-## Project Structure
+NetWatch is a cybersecurity-focused project developed using Python.
+
+It provides an interactive dashboard for monitoring network-related information and understanding system activity through data analysis and visualization.
+
+The project demonstrates the practical application of Python programming, network monitoring concepts, data processing, and dashboard development.
+
+## 🎯 Project Objectives
+
+- Understand fundamental network monitoring concepts.
+- Monitor available network statistics and connections.
+- Analyze network connection information.
+- Observe running processes and their network activity.
+- Present network information through interactive visualizations.
+- Explore practical applications of network security monitoring.
+
+## ✨ Key Features
+
+- Interactive Streamlit dashboard.
+- Network traffic statistics monitoring.
+- Active network connection monitoring.
+- TCP and UDP connection information.
+- Process-level network monitoring.
+- Connection risk analysis.
+- Security findings and event history.
+- Graphical representation of network statistics.
+- CSV report functionality.
+
+*Note: Features are subject to the functionality implemented in the source code.*
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Streamlit | Interactive dashboard development |
+| Psutil | System and network monitoring |
+| Pandas | Data processing and organization |
+| Plotly | Interactive data visualization |
+
+## 📁 Project Structure
 
 ```text
-NetWatch/
+Network-Monitoring-Dashboard/
+│
 ├── app.py
 ├── network_analyzer.py
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-└── assets/
-    └── dashboard.png
+│
+├── assets/
+│   └── architecture.md
+│
+├── docs/
+│   └── architecture.md
+│
+└── screenshots/
+    ├── 01_Dashboard_Overview.png
+    ├── 02_Connection_Monitor.png
+    ├── 03_Process_Monitoring.png
+    ├── 04_Security_Analysis.png
+    └── 05_Security_Events.png
 ```
 
-## Installation
+## 🏗️ System Architecture
 
-### 1. Clone the repository
+The system architecture describes the overall workflow of NetWatch, including data collection, network analysis, data processing, and dashboard visualization.
+
+**Architecture Reference:**
+
+[View System Architecture](assets/architecture.md)
+
+## 📚 Technical Documentation
+
+Detailed technical documentation explains the internal structure and working of the application.
+
+It includes:
+
+- Architecture and component descriptions.
+- Data collection layer.
+- Network analysis layer.
+- Data processing workflow.
+- Dashboard presentation layer.
+- Technologies and libraries.
+- Security considerations.
+- Future improvements.
+
+**Read the Technical Documentation:**
+
+[View Technical Architecture Documentation](docs/architecture.md)
+
+## 📸 Project Screenshots
+
+The following screenshots demonstrate the different sections of the NetWatch dashboard.
+
+### 1. Dashboard Overview
+
+Main dashboard displaying network monitoring information and statistics.
+
+![Dashboard Overview](screenshots/01_Dashboard_Overview.png)
+
+### 2. Network Connection Monitor
+
+Displays available network connection information and connection statistics.
+
+![Connection Monitor](screenshots/02_Connection_Monitor.png)
+
+### 3. Process-Level Network Monitoring
+
+Shows process-related monitoring information.
+
+![Process Monitoring](screenshots/03_Process_Monitoring.png)
+
+### 4. Security Monitoring and Risk Analysis
+
+Displays security-related findings and connection risk analysis.
+
+![Security Analysis](screenshots/04_Security_Analysis.png)
+
+### 5. Security Events History
+
+Displays recorded security events and available reporting options.
+
+![Security Events](screenshots/05_Security_Events.png)
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/dubeyaaditya16-sudo/Network-Monitoring-Dashboard.git
 ```
 
-### 2. Navigate into the project
+### 2. Navigate to the Project Folder
 
 ```bash
-cd NetWatch
+cd Network-Monitoring-Dashboard
 ```
 
-### 3. Create a virtual environment
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-### 4. Activate the environment (Windows)
+### 4. Activate the Environment
+
+For Windows PowerShell:
 
 ```powershell
 .\venv\Scripts\Activate.ps1
 ```
 
-### 5. Install dependencies
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 6. Launch NetWatch
+### 6. Run the Application
 
 ```bash
 streamlit run app.py
 ```
 
-## Usage
+The dashboard will open in your browser at:
 
-1. Launch the Streamlit application.
-2. Open the dashboard in your browser.
-3. Monitor network traffic and connection statistics.
-4. Review connection risk scores and suspicious activity.
-5. Examine security event history.
-6. Generate and export security reports.
+```text
+http://localhost:8501
+```
 
-## Project Objectives
+## 🔍 Learning Outcomes
+Through this project, I explored:
+- Python-based network monitoring.
+- Network connections and traffic statistics.
+- Process-level monitoring.
+- Network security analysis concepts.
+- Interactive dashboard development.
+- Data processing and visualization.
+- Practical cybersecurity applications.
 
-- Develop practical Python programming skills.
-- Understand network monitoring and traffic analysis.
-- Explore cybersecurity event detection.
-- Visualize network activity through dashboards.
-- Build a practical cybersecurity portfolio project.
+## 🚀 Future Enhancements
+- Advanced network traffic analysis.
+- Historical network traffic reporting.
+- Improved anomaly detection.
+- Configurable security alerts.
+- Enhanced network protocol analysis.
+- Additional monitoring and reporting features.
 
-## Future Improvements
+## 👨‍💻 Author
+**Aditya Dubey**
+Cybersecurity Student | Python | Network Security | Information Security
 
-- Advanced anomaly detection.
-- IP reputation analysis.
-- Geolocation-based IP visualization.
-- Improved alert management.
-- Historical traffic analytics.
-- Enhanced security reporting.
-
-## Disclaimer
-
-NetWatch is intended for educational and authorized network monitoring purposes. Only monitor networks and systems for which you have permission.
-
-## Author
-
-Developed as a cybersecurity and Python development portfolio project.
+## 📄 License
+This project is developed for educational and learning purposes.
+A formal open-source license may be added in the future.
