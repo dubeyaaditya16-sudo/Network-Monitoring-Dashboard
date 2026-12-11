@@ -1,25 +1,26 @@
 
-# Python
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
 __pycache__/
 *.py[cod]
 *.pyo
 
-# Virtual environment
-venv/
-.env/
-
-# Secrets
+# Environment variables and secrets
 .env
-*.key
-*.pem
+.env.*
+!.env.example
 
-# Backups
-app_backup.py
-app copy.py
-
-# IDE
+# IDE settings
 .vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
 
 # Temporary files
 *.log
-.DS_Store
+*.tmp

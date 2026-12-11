@@ -1,0 +1,52 @@
+NETWATCH
+   NETWORK SECURITY MONITORING
+                  |
+                  |
+       SYSTEM & NETWORK DATA
+                  |
+       ----------------------
+       |         |          |
+   Network    Running    System
+ Connections  Processes  Information
+       |         |          |
+       ----------------------
+                  |
+                  |
+        DATA COLLECTION LAYER
+                  |
+             PYTHON
+             PSUTIL
+                  |
+                  |
+        NETWORK ANALYSIS LAYER
+                  |
+        network_analyzer.py
+                  |
+       -----------------------
+       |                     |
+ Connection Analysis   Risk Detection
+       |                     |
+       -----------------------
+                  |
+                  |
+         DATA PROCESSING
+                  |
+                PANDAS
+                  |
+                  |
+         STREAMLIT DASHBOARD
+                  |
+       -----------------------
+       |          |          |
+   Network      TLS       Process
+ Monitoring  Monitoring  Monitoring
+       |          |          |
+       -----------------------
+                  |
+                  |
+       VISUALIZATION & RESULTS
+                  |
+       -----------------------
+       |          |          |
+     Charts    Security   Network
+              Findings   Statistics
